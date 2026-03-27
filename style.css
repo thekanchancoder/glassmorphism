@@ -1,0 +1,191 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+body {
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-image: url(./9781453.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.card:hover{
+     animation-name: move;
+  animation-timing-function: linear;
+  animation-duration: 2s;
+  transition: all ease 0.9s;
+}
+.card {
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+cursor: pointer;
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  height: 300px;
+  width: 250px;
+
+  border-radius: 10px;
+  padding: 20px;
+  text-align: center;
+}
+
+.profile:hover {
+  animation-name: circle;
+  animation-timing-function: linear;
+  animation-duration: 0.9s;
+  /* animation-iteration-count: infinite; */
+}
+.profile {
+    overflow: hidden;
+  cursor: pointer;
+  margin-left: 50px;
+  height: 100px;
+  width: 100px;
+  border-radius: 50%;
+  border: none;
+  background-image: url(https://images.unsplash.com/photo-1602233158242-3ba0ac4d2167?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8Z2lybHxlbnwwfHwwfHx8MA%3D%3D);
+  background-size: cover;
+  background-position: center;
+}
+
+.card h1 {
+  padding-top: 15px;
+  font-size: 23px;
+  color: black;
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+}
+.card h2 {
+  padding-top: 10px;
+  font-size: 15px;
+  color: red;
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+}
+.card p {
+  padding-top: 10px;
+  font-size: 10px;
+  color: rgba(182, 144, 7, 0.952);
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+}
+.icons {
+  padding-top: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+.social-icon {
+  height: 25px;
+  width: 25px;
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 17px;
+  transition: transform 0.3s ease;
+}
+.instra {
+  border: 2px solid #ca3365;
+}
+.twitter {
+  border: 2px solid #2b99de;
+}
+.youtube {
+  border: 2px solid #dc1818;
+}
+.linkedin {
+  border: 2px solid rgba(255, 255, 0, 0.816);
+}
+.instra i {
+  color: #e1306c;
+}
+.twitter i {
+  color: #1877f2;
+}
+.youtube i {
+  color: #ff0000;
+}
+.linkedin i {
+  color: rgba(255, 255, 0, 0.816);
+}
+.instra:hover {
+  border: 2px solid #e80c56;
+  box-shadow: 0 0 15px #e80c56;
+  transition: all ease-in 0.4s;
+}
+.twitter:hover {
+  border: 2px solid #1877f2;
+  box-shadow: 0 0 15px #1877f2;
+  transition: all ease-in 0.4s;
+}
+.youtube:hover {
+  border: 2px solid #ff0000;
+  box-shadow: 0 0 15px #ff0000;
+  transition: all ease-in 0.4s;
+}
+.linkedin:hover {
+  border: 2px solid yellow;
+  box-shadow: 0 0 15px yellow;
+  transition: all ease-in 0.4s;
+}
+@keyframes move {
+  from {
+    transform: rotateY(0deg);
+  }
+  to {
+    transform: rotateY(360deg);
+  }
+}
+
+@keyframes forword {
+  from {
+    transform: rotateY(0deg);
+  }
+  to {
+    transform: rotateY(360deg);
+  }
+}
+@keyframes backword {
+  from {
+    transform: rotateY(360deg);
+  }
+  to {
+    transform: rotateY(0deg);
+  }
+}
+.icons .social-icon:hover {
+  transform: scale(1.1);
+}
+.social-icon:hover i {
+  animation-name: forword;
+  animation-duration: 0.6s;
+  animation-timing-function: linear;
+}
+
+.social-icon:not(:hover) i {
+  animation-name: backword;
+  animation-duration: 0.6s;
+  animation-timing-function: linear;
+}
+
+@keyframes circle {
+  from {
+    transform: translatey(0px);
+  }
+  to {
+    transform: translatey(5px);
+  }
+
+
+}
